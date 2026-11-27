@@ -1,0 +1,337 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    padding: 2rem 5%;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    color: #e2e8f0;
+    background-color: #0f172a;
+    background-image: radial-gradient(circle at top right, #1e1b4b, transparent 400px),
+        radial-gradient(circle at bottom left, #0f172a, transparent 400px);
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+h2 {
+    color: #38bdf8;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    font-weight: 700;
+    border-bottom: 1px solid #1e293b;
+    padding-bottom: 0.5rem;
+}
+
+.nav-menu {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    padding: 1rem;
+    gap: 1rem;
+    border-bottom: solid 1px rgba(255, 255, 255, 0.1);
+    background-color: rgba(30, 41, 59, 0.8);
+    backdrop-filter: blur(10px);
+    border-radius: 12px;
+    margin-bottom: 2rem;
+}
+
+.nav-menu a {
+    display: inline-block;
+    min-width: 9rem;
+    padding: 0.6rem 1rem;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    text-align: center;
+    text-decoration: none;
+    color: #94a3b8;
+    transition: all 0.3s ease;
+}
+
+.nav-menu a:hover {
+    color: #f8fafc;
+    background-color: rgba(255, 255, 255, 0.05);
+    border-color: #38bdf8;
+}
+
+.nav-menu a[aria-current='page'] {
+    color: #ffffff;
+    background: linear-gradient(135deg, #6366f1, #3b82f6);
+    border: none;
+    box-shadow: 0 4px 14px 0 rgba(59, 130, 246, 0.39);
+}
+
+.content-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+}
+
+main {
+    padding: 1rem;
+}
+
+.h1 {
+    font-style: italic;
+    font-weight: 800;
+    font-size: 2rem;
+    color: #a78bfa;
+}
+
+#main-title {
+    background: linear-gradient(to right, #38bdf8, #818cf8, #c084fc);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 3rem;
+    font-weight: 900;
+    margin-bottom: 1.5rem;
+    text-shadow: 0 10px 30px rgba(192, 132, 252, 0.2);
+}
+
+.card {
+    margin: 1.5rem 0;
+    padding: 2.5rem;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 16px;
+    max-width: 600px;
+    background-color: rgba(30, 41, 59, 0.6);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.2), 0 10px 10px -5px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+hr {
+    border: none;
+    height: 1px;
+    background: linear-gradient(to right, transparent, #334155, transparent);
+    margin: 3rem 0;
+}
+
+form {
+    background: rgba(30, 41, 59, 0.4);
+    padding: 2rem;
+    border-radius: 16px;
+    max-width: 500px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+label {
+    display: block;
+    margin-top: 1rem;
+    margin-bottom: 0.5rem;
+    color: #94a3b8;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    background-color: #0f172a;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    color: #f8fafc;
+    font-family: inherit;
+    transition: all 0.2s;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: #38bdf8;
+    box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.2);
+}
+
+button[type="submit"] {
+    margin-top: 1.5rem;
+    padding: 0.75rem 2rem;
+    background: linear-gradient(135deg, #10b981, #059669);
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s;
+    box-shadow: 0 4px 6px -1px rgba(16, 185, 129, 0.2);
+}
+
+button[type="submit"]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 15px -3px rgba(16, 185, 129, 0.3);
+}
+
+#about-me {
+    max-width: 100%;
+}
+
+.box p {
+    font-size: 1.2rem;
+    color: #f8fafc;
+    padding: 8px 5px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.gallery {
+    text-align: center;
+    width: 100%;
+}
+
+#gallery-img {
+    width: 100%;
+    max-height: 80vh;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+#next-btn {
+    padding: 10px 20px;
+    font-size: 1rem;
+    background: linear-gradient(135deg, #6366f1, #3b82f6);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+#next-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 14px 0 rgba(59, 130, 246, 0.39);
+}
+
+/* ==========================================================================
+   [Week 13 Core Concept] Responsive Web Optimization (Supports Mobile Devices <= 768px)
+   - Utilize Media Queries to shift into a mobile-friendly UI/UX layout.
+   - CRITICAL WARNING: If you remove this entire media query block, your page will NOT 
+     break or change on wide desktop screens. However, when viewed on actual smartphones 
+     (e.g., iPhone/Android with ~390px width), severe layout breakages will occur:
+     1) Giant 3rem text will overflow and clip past the screen edge.
+     2) Fixed 600px cards will trigger massive horizontal scrollbars.
+     3) Desktop-sized 80vh images will require endless vertical scrolling.
+     4) Small desktop-friendly buttons will become extremely hard to touch with fingers.
+   ========================================================================== */
+@media (max-width: 768px) {
+    /* 1. Mobile Navigation Menu: Switch layout from row to column to optimize narrow screens
+       - Prevent side-by-side links from squishing, overlapping, or becoming unclickable. */
+    .nav-menu {
+        /* Override display rules to stack menu links vertically in a single column layout. */
+        flex-direction: column;
+        /* Increase vertical space (gap) between stacked menu items to enhance tap accuracy. */
+        gap: 0.75rem;
+        /* CSS Shorthand: padding: [Top & Bottom] [Left & Right]
+           - We expanded Top/Bottom padding from 1rem to 1.25rem to give vertically-stacked links 
+             more breathing room (better UX), while keeping Left/Right padding at 1rem. */
+        padding: 1.25rem 1rem;
+    }
+
+    .nav-menu a {
+        /* Expand link block width to fill the entire container width in vertical stack. */
+        width: 100%;
+        /* Reset and remove the desktop's min-width (9rem) constraint. 
+           - Without 'unset', the button will refuse to shrink below 144px, causing 
+             catastrophic overflow and broken layouts on extremely narrow mobile viewports. */
+        min-width: unset;
+        /* Enforce Mobile UX Touch Guidelines: set height to min 44px so it is easy to touch without mis-clicking. */
+        min-height: 44px;
+        /* Use Flexbox horizontally and vertically inside the button to align descriptive text perfectly. */
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    /* 2. Title Scale Down & Re-centering
+       - Scale down font-size from desktop's giant 3rem (48px) to mobile-friendly 1.8rem (28.8px).
+       - Center-align text to enhance visual balance on narrow, single-column portrait viewports.
+       - Decrease margin-bottom from desktop defaults to maintain proper spacing proportions on small screens. */
+    #main-title {
+        font-size: 1.8rem;
+        text-align: center;
+        margin-bottom: 1rem;
+    }
+
+    /* 3. Fluid Grid Adjustments: Transform fixed-width cards into 100% fluid layouts
+       - Decrease the vertical spacing gaps (from 2rem to 1.25rem) to preserve precious mobile screen estate. */
+    .content-wrapper {
+        gap: 1.25rem;
+    }
+
+    .card {
+        /* Overwrite desktop card's width to adapt seamlessly to small screens. */
+        width: 100%;
+        /* Force container to match smartphone screen boundaries, completely eliminating horizontal scrolling. */
+        max-width: 100%;
+        /* Shrink internal card padding (from desktop's 2.5rem to mobile's 1.5rem) to maximize readable text area. */
+        padding: 1.5rem;
+        /* Decrease outer margin space to keep the layout dense and clean on mobile screens. */
+        margin: 0.75rem 0;
+    }
+
+    /* 4. Responsive Image Height: Restrict max-height on images to minimize vertical scrolling
+       - Scale down image vertical boundary limit from giant 80vh to 50vh (50% of mobile screen height).
+       - This ensures description text and 'Next' buttons are immediately visible without endless scrolling. */
+    #gallery-img {
+        max-height: 50vh;
+    }
+
+    /* 5. Touch Target Accessibility: Apply Apple/Android UI guidelines (min 44px) for all clickable buttons
+       - Apply 44px minimum vertical height rule to all button elements for fat-finger touch prevention.
+       - Stretch button width to 100% to maximize hit/interaction success rates on mobile viewports.
+       - Implement display:flex with centering to guarantee centered texts inside larger touch dimensions. */
+    button,
+    #next-btn,
+    button[type="submit"] {
+        min-height: 44px;
+        width: 100%;
+        font-size: 1rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    /* 6. Mobile Form Optimization: Adjust margins and paddings for a full-bleed feel
+       - Make form card span full screen width (100%) and shrink internal padding to 1.25rem.
+       - Ensures input fields and textareas have comfortable typing borders on small screens. */
+    form {
+        width: 100%;
+        max-width: 100%;
+        padding: 1.25rem;
+    }
+}
+/* Retain the Week 11 light/dark switch across the whole responsive portfolio. */
+body:not(.dark-mode) { color: #243447; background: #f5f7fa; }
+body:not(.dark-mode) .card, body:not(.dark-mode) form,
+body:not(.dark-mode) .nav-menu { background: #fff; border-color: #cbd5e1; }
+body:not(.dark-mode) h2 { color: #0369a1; }
+body:not(.dark-mode) .box p, body:not(.dark-mode) .nav-menu a,
+body:not(.dark-mode) label { color: #243447; }
+body:not(.dark-mode) input, body:not(.dark-mode) textarea { background: #fff; color: #243447; }
+body:not(.dark-mode) #main-title { background: none; -webkit-text-fill-color: currentColor; color: #0369a1; }
+#theme-btn { 
+        padding: 10px 20px; 
+        border-radius: 8px; 
+        margin-bottom: 1rem; 
+        width: auto;
+        min-height: 36px;
+        padding: 0.4rem 0.85rem;
+        font-size: 0.85rem;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        display: flex;
+        min-height: 36px;
+        padding: 0.4rem 0.85rem;
+        font-size: 0.85rem;
+        margin: 0 auto 0.75rem auto;
+    } 
+#interests { margin: 1rem 0; padding: 1rem; border: 1px solid #94a3b8; border-radius: 8px; }
+footer { text-align: center; padding: 1rem; }
